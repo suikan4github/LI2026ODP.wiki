@@ -1,7 +1,7 @@
 Key Matrix mapping of the calculator (EL-210)
 
 |  Row  | Key0  |  Key1  |  Key2  |
-| ----- | ----- | ------ | ------ |
+| :---: | :---: | :---:  | :---:  |
 |   0   |   CE  |  X->M  |   0    |
 |   1   |       |   7    |   4    |
 |   2   |   CM  |   8    |   1    |
